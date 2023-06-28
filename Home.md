@@ -10,7 +10,7 @@ We're trying to identify candidates that could become part of this module.
 - [ ] `go.artefactual.dev/tools/auth` - Authentication and authorization helpers.
 - [ ] `go.artefactual.dev/tools/watcher` - Filesystem watcher.
 - [ ] `go.artefactual.dev/tools/amflow` - Archivematica workflow utils.
-- [ ] `go.artefactual.dev/tools/temporal` - Temporal utils (logger wrappers, workflow utils..)
+- [ ] `go.artefactual.dev/tools/temporal` - Temporal utils (logger wrappers, workflow utils...)
 - [ ] `go.artefactual.dev/tools/amclient` - Archivematica API client.
 - [ ] `go.artefactual.dev/tools/ambundler` - Archivematica transfer package creator.
 - [ ] `go.artefactual.dev/tools/ssclient` - Archivematica Storage Service API client.
