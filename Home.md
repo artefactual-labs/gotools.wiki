@@ -5,6 +5,7 @@ We're trying to identify candidates that could become part of this module.
 - [ ] `go.artefactual.dev/tools/log` :construction: - Thin logr/zap wrapper.
 - [ ] `go.artefactual.dev/tools/ref` - One-liners to deal with pointers and zero values.
 - [ ] `go.artefactual.dev/tools/mockutil` - Additional helpers for github.com/uber/mock.
+- [ ] `go.artefactual.dev/tools/fsutil` - fsutil.Move.
 - [ ] `go.artefactual.dev/tools/httpmw` - HTTP middlewares, e.g. `WriteTimeout`.
 - [ ] `go.artefactual.dev/tools/auth` - Authentication and authorization helpers.
 - [ ] `go.artefactual.dev/tools/watcher` - Filesystem watcher.
