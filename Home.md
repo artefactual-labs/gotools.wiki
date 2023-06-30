@@ -30,5 +30,5 @@ Please help us identify new candidates!
 | go.artefactual.dev/tools/blob      | Go CDK Blob utils (drivers, test utils...).          |
 | go.artefactual.dev/tools/bagit     | BagIt utils.                                         |
 
-[go.artefactual.dev/tools/log]: https://go.artefactual.dev/tools/log
-[go.artefactual.dev/tools/ref]: https://go.artefactual.dev/tools/ref
+[go.artefactual.dev/tools/log]: https://pkg.go.dev/go.artefactual.dev/tools/log
+[go.artefactual.dev/tools/ref]: https://pkg.go.dev/go.artefactual.dev/tools/ref
