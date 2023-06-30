@@ -1,5 +1,11 @@
 Welcome to the go.artefactual.dev/tools wiki!
 
+This module houses a diverse set of packages. While they may eventually become standalone modules, this transition depends on our capacity to hadnle such workload which is currently beyond our bandwidth.
+
+## Stability
+
+`go.artefactual.dev/tools` is currently in its experimental stage and has not yet reached version 1, indicating that backward-incompatible changes could potentially occur.
+
 ## Changelog
 
 - [v0.2.0](https://github.com/artefactual-labs/gotools/compare/v0.1.0...v0.2.0)
