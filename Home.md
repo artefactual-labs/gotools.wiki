@@ -28,7 +28,3 @@ Please help us identify new candidates!
 
 [go.artefactual.dev/tools/log]: https://go.artefactual.dev/tools/log
 [go.artefactual.dev/tools/ref]: https://go.artefactual.dev/tools/ref
-
-
-### Why don't you have a changelog?
-
