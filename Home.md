@@ -1,5 +1,3 @@
-Welcome to the go.artefactual.dev/tools wiki!
-
 This module houses a diverse set of packages. While they may eventually become standalone modules, this transition depends on our capacity to hadnle such workload which is currently beyond our bandwidth.
 
 ## Stability
