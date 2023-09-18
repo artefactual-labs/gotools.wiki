@@ -6,6 +6,7 @@ This module houses a diverse set of packages. While they may eventually become s
 
 ## Changelog
 
+- [v0.5.0](https://github.com/artefactual-labs/gotools/compare/v0.4.0...v0.5.0)
 - [v0.4.0](https://github.com/artefactual-labs/gotools/compare/v0.3.0...v0.4.0)
 - [v0.3.0](https://github.com/artefactual-labs/gotools/compare/v0.2.0...v0.3.0)
 - [v0.2.0](https://github.com/artefactual-labs/gotools/compare/v0.1.0...v0.2.0)
