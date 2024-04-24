@@ -19,22 +19,24 @@ This module houses a diverse set of packages. While they may eventually become s
 
 Please help us identify new candidates!
 
-| Package                            | Description                                          |
-|------------------------------------|------------------------------------------------------|
-| [go.artefactual.dev/tools/log]     | Thin logr/zap wrapper.                               |
-| [go.artefactual.dev/tools/ref]     | One-liners to deal with pointers and zero values.    |
-| go.artefactual.dev/tools/mockutil  | Additional helpers for github.com/uber/mock.         |
-| go.artefactual.dev/tools/bucket    | Go CDK Blob utils (drivers, test utils...).          |
-| go.artefactual.dev/tools/fsutil    | E.g. `fsutil.Move`.                                  |
-| go.artefactual.dev/tools/httpmw    | HTTP middlewares, e.g. WriteTimeout.                 |
-| go.artefactual.dev/tools/auth      | Authentication and authorization helpers.            |
-| go.artefactual.dev/tools/watcher   | Filesystem watcher.                                  |
-| go.artefactual.dev/tools/amflow    | Archivematica workflow utils.                        |
-| go.artefactual.dev/tools/temporal  | Temporal utils (logger wrappers, workflow utils...). |
-| go.artefactual.dev/tools/transfer  | Archivematica transfer package creator (ambundler)   |
-| go.artefactual.dev/tools/ssclient  | Archivematica Storage Service API client.            |
-| go.artefactual.dev/tools/bagit     | BagIt utils.                                         |
-| go.artefactual.dev/tools/migrate   | Database migration tools                             |
+| Package                              | Description                                          |
+|--------------------------------------|------------------------------------------------------|
+| [go.artefactual.dev/tools/log]       | Thin logr/zap wrapper.                               |
+| [go.artefactual.dev/tools/ref]       | One-liners to deal with pointers and zero values.    |
+| [go.artefactual.dev/tools/mockutil]  | Additional helpers for github.com/uber/mock.         |
+| [go.artefactual.dev/tools/bucket]    | Go CDK Blob utils (drivers, test utils...).          |
+| go.artefactual.dev/tools/fsutil      | E.g. `fsutil.Move`.                                  |
+| go.artefactual.dev/tools/httpmw      | HTTP middlewares, e.g. WriteTimeout.                 |
+| go.artefactual.dev/tools/auth        | Authentication and authorization helpers.            |
+| go.artefactual.dev/tools/watcher     | Filesystem watcher.                                  |
+| go.artefactual.dev/tools/amflow      | Archivematica workflow utils.                        |
+| [go.artefactual.dev/tools/temporal]  | Temporal utils (logger wrappers, workflow utils...). |
+| go.artefactual.dev/tools/transfer    | Archivematica transfer package creator (ambundler)   |
+| go.artefactual.dev/tools/bagit       | BagIt utils.                                         |
+| go.artefactual.dev/tools/migrate     | Database migration tools                             |
 
 [go.artefactual.dev/tools/log]: https://pkg.go.dev/go.artefactual.dev/tools/log
 [go.artefactual.dev/tools/ref]: https://pkg.go.dev/go.artefactual.dev/tools/ref
+[go.artefactual.dev/tools/mockutil]: https://pkg.go.dev/go.artefactual.dev/tools/mockutil
+[go.artefactual.dev/tools/bucket]: https://pkg.go.dev/go.artefactual.dev/tools/bucket
+[go.artefactual.dev/tools/temporal]: https://pkg.go.dev/go.artefactual.dev/tools/temporal
